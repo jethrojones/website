@@ -12,6 +12,8 @@ content_type: post
 date: 2014-02-14
 original_post_path: _posts/2014-02-14-2014-11-8-pbis-at-copperview.md
 permalink: /2014/02/14/2014-11-8-pbis-at-copperview/
+redirect_from:
+  - /2014/02/13/pbis-at-copperview/
 ---
 
 #Solving the Behavior Puzzle
