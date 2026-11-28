@@ -16,7 +16,7 @@ permalink: /2015/10/18/principalkafelekeynote/
 I've heard of 
 [Principal Kafele](http://principalkafele.com) before, and it was really amazing to hear him speak today. He spoke to a room full of principals and other leaders in Alaska. Very inspiring and moving words.
 
-#Principal Kafele
+# Principal Kafele
 
 
 Critical leadership questions for inspiring school wide excellence

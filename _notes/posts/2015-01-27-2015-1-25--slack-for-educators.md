@@ -19,7 +19,7 @@ We used a new product for our district collaboration at the conference we attend
 [here](http://slack.com).
 
 
-#Pros
+# Pros
 
 
 
@@ -49,7 +49,7 @@ Integrations. Integrations allow you pull things into slack. If you have used
 You can see all the links that were shared in a specific channel which is really cool. That could come in really handy for how we used this tool this weekend.
 
 
-#Cons
+# Cons
 
 
 

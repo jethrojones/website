@@ -11,7 +11,7 @@ date: 2026-05-27 08:38:28
 last_modified_at: 2026-05-27 08:38:28
 ---
 
-##[About](/about-1) - 
+## [About](/about-1) -
 [Curriculum](/curriculum) - 
 [How it Works](/how-it-works) - 
 [Students](/students-who-thrive) - 
@@ -150,7 +150,7 @@ last_modified_at: 2026-05-27 08:38:28
 
 
 
-###All Students Thrive
+### All Students Thrive
 
 
 Our approach ensures that every student is successful. We personalize everything to the student. Each Learning Coach has a maximum of 20 students on their caseload, which means that your Learning Coach isn't going to have as many students as most regular public schools have.
@@ -266,7 +266,7 @@ Our approach ensures that every student is successful. We personalize everything
 
 
 
-###Characteristics of Success
+### Characteristics of Success
 
 
 While curricular knowledge is important, the reality is that we forget most of what we learn in school, so our focus is on helping kids develop the traits, mindsets, and dispositions that will help them be most successful in life.

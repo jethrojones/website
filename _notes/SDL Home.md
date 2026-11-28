@@ -11,7 +11,7 @@ date: 2026-05-27 08:38:28
 last_modified_at: 2026-05-27 08:38:28
 ---
 
-#We help schools and districts find simple solutions to the complex educational problems they face every day.
+# We help schools and districts find simple solutions to the complex educational problems they face every day.
 
 
 
@@ -37,7 +37,7 @@ last_modified_at: 2026-05-27 08:38:28
 
 
 
-##Enter your email to receive updates, tips, and announcements.
+## Enter your email to receive updates, tips, and announcements.
 
 
 
@@ -256,7 +256,7 @@ Thank you!
 
 
 
-##[About](/about-us)
+## [About](/about-us)
 
 
 Find out about our organization, mission, our methods.
@@ -287,7 +287,7 @@ Find out about our organization, mission, our methods.
 
 
 
-##[Take Action](/take-action)
+## [Take Action](/take-action)
 
 
 Ready to take the next step?

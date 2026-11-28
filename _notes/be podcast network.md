@@ -113,7 +113,7 @@ Learn the strategies I’m using to make passive income before the podcast launc
 
 
   
-###Join us...
+### Join us...
 
 
 We are creating the best podcast network for educators. Enter your email To get notified when we launch in August.
@@ -122,10 +122,10 @@ We are creating the best podcast network for educators. Enter your email To get 
 
 
 
-#Featured Shows
+# Featured Shows
 
 
-##Shows that help you BE the change you want to see in the world
+## Shows that help you BE the change you want to see in the world
 
 
 

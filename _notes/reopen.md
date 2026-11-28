@@ -348,7 +348,7 @@ Outcomes:
 
   
 
-#Bonuses
+# Bonuses
 
   
 
@@ -378,7 +378,7 @@ The
 
   
 
-###Bonus #2
+### Bonus #2
 
   
 

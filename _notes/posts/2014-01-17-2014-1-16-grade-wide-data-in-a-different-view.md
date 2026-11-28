@@ -15,6 +15,8 @@ content_type: post
 date: 2014-01-17
 original_post_path: _posts/2014-01-17-2014-1-16-grade-wide-data-in-a-different-view.md
 permalink: /data/2014/01/17/2014-1-16-grade-wide-data-in-a-different-view/
+redirect_from:
+  - /2014/01/16/aptm-data-collection/
 ---
 
 At our school, we do "Curriculum Conferences" or "Academic Parent-Team Meetings". These are an extra parent-teacher conference-like setup that was pioneered by the 

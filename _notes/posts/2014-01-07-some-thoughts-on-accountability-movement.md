@@ -10,6 +10,8 @@ blogger_orig_url: https://mrjonesed.blogspot.com/2014/01/some-thoughts-on-accoun
 content_type: post
 original_post_path: _posts/2014-01-07-some-thoughts-on-accountability-movement.html
 permalink: /2014/01/07/some-thoughts-on-accountability-movement/
+redirect_from:
+  - /2014/01/06/accountability-movement/
 last_modified_at: 2026-04-24 14:18:20
 ---
 I listened to the podcast [Staff

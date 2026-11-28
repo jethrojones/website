@@ -1,6 +1,36 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
 [build]
   command = "bundle install --jobs 4 --retry 3 && bundle exec jekyll build --trace"
   publish = "_site"
 
 [build.environment]
   NODE_VERSION = "22"
+
+# Downloads and feeds require HTTP redirects, not HTML redirect documents.
+[[redirects]]
+  from = "/assets/Copperview%20PBIS%20Matrix.pdf"
+  to = "/assets/copperview-pbis-matrix.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/assets/Copperview%20PBIS%20Matrix.xlsx"
+  to = "/assets/copperview-pbis-matrix.xlsx"
+  status = 301
+
+[[redirects]]
+  from = "/assets/PBIS%20initiatives%20at%20Copperview%20small.pdf"
+  to = "/assets/copperview-pbis-initiatives.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/assets/odrs%20over%20three%20years.png"
+  to = "/assets/copperview-odrs-over-three-years.png"
+  status = 301
+
+[[redirects]]
+  from = "/feeder.xml"
+  to = "/feed.xml"
+  status = 301
+
+# Redirect rules added by Codex on 2026-11-28 11:29 PT on Jethro-MBP

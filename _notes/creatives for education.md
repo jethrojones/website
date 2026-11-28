@@ -11,7 +11,7 @@ date: 2026-05-27 08:38:28
 last_modified_at: 2026-05-27 08:38:28
 ---
 
-#Educators
+# Educators
 
 
 
@@ -95,7 +95,7 @@ Wouldn't you want to show this to your students when they need to see a school b
 
 
 
-#Photographers & Designers
+# Photographers & Designers
 
 
 

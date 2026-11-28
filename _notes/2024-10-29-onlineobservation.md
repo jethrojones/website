@@ -47,7 +47,7 @@ Here is the
 
 
 
-##How to make Individual Teacher Spreadsheets
+## How to make Individual Teacher Spreadsheets
 
 
 

@@ -20,7 +20,7 @@ original_post_path: _posts/2020-12-21-cybertrapspodcast.md
 permalink: /podcast/cybertraps/2020/12/21/cybertrapspodcast/
 ---
 
-##Catch the Trailer for the new podcast below:
+## Catch the Trailer for the new podcast below:
 
 
 
@@ -47,7 +47,7 @@ permalink: /podcast/cybertraps/2020/12/21/cybertrapspodcast/
 
 
 
-##Our first interview with Tessa Stuckey
+## Our first interview with Tessa Stuckey
 
 
 
